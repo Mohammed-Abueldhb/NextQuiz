@@ -24,6 +24,7 @@ import StudentDiscussions from "./pages/student/StudentDiscussions";
 import StudentCalendar from "./pages/student/StudentCalendar";
 import StudentNotifications from "./pages/student/StudentNotifications";
 import StudentProfile from "./pages/student/StudentProfile";
+import StudentRecommendations from "./pages/student/StudentRecommendations";
 
 // Teacher Pages
 import TeacherDashboard from "./pages/teacher/TeacherDashboard";
@@ -73,6 +74,14 @@ const App = () => (
               element={
                 <ProtectedRoute requiredRole="student">
                   <StudentCourses />
+                </ProtectedRoute>
+              } 
+            />
+            <Route 
+              path="/student/recommendations" 
+              element={
+                <ProtectedRoute requiredRole="student">
+                  <StudentRecommendations />
                 </ProtectedRoute>
               } 
             />

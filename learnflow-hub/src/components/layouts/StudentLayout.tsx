@@ -1,6 +1,6 @@
 import { useAuth } from '@/hooks/useAuth';
 import { Button } from '@/components/ui/button';
-import { BookOpen, LogOut, User, LayoutDashboard, BookText, FileText, ClipboardList, GraduationCap, MessageSquare, Calendar, Bell, Settings } from 'lucide-react';
+import { BookOpen, LogOut, User, LayoutDashboard, BookText, FileText, ClipboardList, GraduationCap, MessageSquare, Calendar, Bell, Settings, Sparkles } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { cn } from '@/lib/utils';
 import { ThemeToggle } from '@/components/ThemeToggle';
@@ -16,6 +16,7 @@ export function StudentLayout({ children }: StudentLayoutProps) {
   const navItems = [
     { path: '/student/dashboard', label: 'Dashboard', icon: LayoutDashboard },
     { path: '/student/courses', label: 'Courses', icon: BookText },
+    { path: '/student/recommendations', label: 'Recommendations', icon: Sparkles },
     { path: '/student/assignments', label: 'Assignments', icon: FileText },
     { path: '/student/exams', label: 'Exams', icon: ClipboardList },
     { path: '/student/certificates', label: 'Certificates', icon: GraduationCap },
