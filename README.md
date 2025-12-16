@@ -75,5 +75,3 @@ Detailed analytics and reporting dashboards
 Conclusion
 
 This project aims to modernize the learning process by providing a structured, personalized, and interactive educational platform. By combining smart recommendations with clear progress tracking, the system helps students stay motivated and focused while giving instructors powerful tools to manage learning content effectively.
-
-لو عاوز:
